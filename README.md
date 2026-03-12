@@ -1,4 +1,4 @@
-# Heathcare-Data-Warehouse-OLAP-Analysis
+
 # Healthcare Data Warehouse and OLAP Analysis
 
 ## Overview
